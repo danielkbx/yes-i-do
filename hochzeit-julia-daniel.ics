@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julia und Daniel//Hochzeit//DE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2d0bff8e-6e8d-4c48-b723-743a37eb2a25
+DTSTAMP:20261207T222036Z
+SEQUENCE:2
+DTSTART:20261228T093000Z
+SUMMARY:Hochzeit von Julia & Daniel
+LOCATION:Rathaus Chemnitz\, Markt 1\, 09111 Chemnitz
+DESCRIPTION:Nach der Trauung auf einen Glühwein auf den Weihnachtsmarkt.
+  Anschließend Mittagessen und Kaffee in der Alten Mühle\,
+  An der Alten Mühle 10\, 09117 Chemnitz.
+END:VEVENT
+END:VCALENDAR

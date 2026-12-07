@@ -1,0 +1,411 @@
+:root {
+  color-scheme: light;
+  --papier: #faf6ef;
+  --tinte: #352e2a;
+  --bordeaux: #482032;
+  --wein: #681f36;
+  background: var(--papier);
+  color: var(--tinte);
+  font:
+    1.125rem/1.6 Georgia,
+    serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  margin: 0 auto;
+}
+
+.einladung {
+  text-align: center;
+}
+
+.auftakt {
+  color: var(--papier);
+  background: var(--bordeaux);
+  padding: clamp(2rem, 5vw, 4.5rem) 1rem clamp(5rem, 10vw, 8rem);
+}
+
+.datum {
+  margin: 0;
+  font:
+    500 0.79rem/1.5 system-ui,
+    sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.auftakt .datum a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2 {
+  font-weight: normal;
+  line-height: 1.06;
+}
+
+h1 {
+  margin: 0.22em 0 0.17em;
+  font-size: clamp(2.8rem, 9.5vw, 8rem);
+  letter-spacing: -0.035em;
+}
+
+h1 i {
+  color: #e5bcb4;
+  font-weight: normal;
+  font-size: 0.79em;
+}
+
+h2 {
+  margin: 0.55em 0;
+  color: var(--wein);
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+}
+
+.gruss {
+  margin: 0.8rem auto 0;
+  font-style: italic;
+  text-wrap: balance;
+  font-size: clamp(1rem, 2vw, 1.4rem);
+}
+
+.foto {
+  position: relative;
+  width: min(81%, 33rem);
+  margin: clamp(-5rem, -6vw, -3rem) auto 0;
+  padding: clamp(0.35rem, 1vw, 0.65rem);
+  background: #fffcf6;
+  box-shadow: 0 0.65rem 1.8rem rgb(50 30 23 / 13%);
+  transform: rotate(-1.35deg);
+}
+
+.foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.fotoflaeche {
+  position: relative;
+  /* Kleine Vorschau im Stylesheet überbrückt die Ladezeit des Fotos. */
+  background: center / cover no-repeat
+    url('data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAADwBQCdASogABgAPslKoksno6Mht/VYAPAZCWgAsO2L/8Y77VGc6HWMXjdVnuwVqnnt615TWhz73AD+9O+hD0ifUQaiTUZ8AfPD2PGxazZwMuUp2xyajGquu+ZJROAWuEBUqweJJ7P92hkgr7LPJ1idgigAwDNu+DVrnYnRdEyH9hE3qEFqBoMFY1Z3RcjoY7cw+r6trnDLFz1oFd5SeSB3Ms+CguXd2pAUGxoZxr9b2CN2BB5QoTKQKedAwWJB14TeP5uhm+4fJmEcyV8owpF7LIzIDHhZPa6gfoG61gENMM906sGIg/GfLzTKvqezsFlTAnr3Nwx9jTHW+onTet42R9imP9x6qSVh5/6jUjo/Kadcz4I81DuGwvhbgAAA');
+}
+
+.liebesschloss {
+  position: absolute;
+  left: 13%;
+  top: 71.3%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.liebesschloss:focus-visible {
+  outline: 2px solid white;
+  box-shadow: 0 0 0 4px var(--wein);
+}
+
+.liebesschloss svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform: rotate(-12deg) scale(0.8);
+  filter: drop-shadow(0 1px 1px rgb(34 17 12 / 55%));
+}
+
+.liebesschloss .buegel {
+  transform-origin: 29px 53px;
+  transform: rotate(-24deg);
+}
+
+.liebesschloss[aria-pressed='true'] .buegel {
+  transform: rotate(0deg);
+}
+
+.liebesschloss[aria-pressed='true'] svg {
+  transform: rotate(-5deg) scale(1.45);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .liebesschloss svg {
+    transition: transform 320ms ease-out;
+  }
+  .liebesschloss .buegel {
+    transition: transform 240ms ease-in;
+  }
+}
+
+.ablauf {
+  width: min(88%, 52rem);
+  margin: clamp(2rem, 6vw, 5rem) auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: clamp(1.5rem, 6vw, 5rem);
+}
+
+.ablauf p {
+  max-width: 32ch;
+  margin: 0.65rem auto;
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--wein);
+  text-underline-offset: 0.18em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--wein);
+  outline-offset: 4px;
+}
+
+dialog {
+  width: min(27rem, calc(100% - 1.5rem));
+  max-height: 85vh;
+  max-height: 85dvh;
+  overflow: auto;
+  padding: clamp(2.8rem, 9vw, 3.5rem) min(7vw, 2.5rem) 1.65rem;
+  color: var(--papier);
+  background: var(--bordeaux);
+  border: 1px solid #86566a;
+  border-radius: 0.65rem;
+  text-align: center;
+  box-shadow: 0 1.4rem 5rem rgb(28 9 18 / 32%);
+}
+
+dialog[open]:not(:modal) {
+  position: relative;
+  inset: auto;
+  margin: 2rem auto;
+}
+
+dialog::backdrop {
+  background: rgb(26 15 21 / 64%);
+  backdrop-filter: blur(4px);
+}
+
+dialog .trenner {
+  width: min(60%, 8rem);
+  color: #e5bcb4;
+}
+
+dialog h2 {
+  margin: 0.55em 0 0.35em;
+  font-size: clamp(1.9rem, 5vw, 2.7rem);
+  color: inherit;
+  text-wrap: balance;
+}
+
+.anschrift {
+  margin: 0;
+  line-height: 1.55;
+}
+
+dialog nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  gap: 0.55rem;
+  border-top: 1px solid #86566a;
+  padding-top: 1rem;
+  margin-top: 1.6rem;
+}
+
+dialog nav a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45em;
+  min-height: 44px;
+  padding: 0.55em 0.65em;
+  color: inherit;
+  font:
+    500 0.9rem/1.45 system-ui,
+    sans-serif;
+  text-decoration: none;
+  border: 1px solid #a87d8d;
+  border-radius: 0.3rem;
+}
+
+dialog nav a:hover,
+dialog nav a:focus-visible {
+  background: var(--papier);
+  color: var(--bordeaux);
+}
+
+dialog:not(:modal) form {
+  display: none;
+}
+
+dialog button {
+  position: absolute;
+  top: 0.25rem;
+  right: 0.25rem;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+dialog button:hover {
+  background: #663748;
+}
+
+dialog button svg {
+  width: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+
+dialog :focus-visible {
+  outline-color: var(--papier);
+  outline-offset: 2px;
+}
+
+.ablauf h2,
+dialog h2 {
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+dialog nav,
+dialog p {
+  overflow-wrap: anywhere;
+}
+
+.trenner {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--wein);
+  width: min(100%, 12rem);
+  margin: 0 auto;
+}
+
+.trenner::before,
+.trenner::after {
+  content: '';
+  flex: 1;
+  height: 1.5px;
+  background: currentColor;
+  clip-path: polygon(0 50%, 100% 0, 100% 100%);
+}
+
+.trenner::after {
+  transform: scaleX(-1);
+}
+
+.trenner svg {
+  width: 1.4rem;
+  height: 1.4rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.auftakt .trenner {
+  color: #e5bcb4;
+  width: min(52%, 17rem);
+}
+
+.auftakt :focus-visible {
+  outline-color: var(--papier);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .foto {
+    animation: foto-ablegen 650ms ease-out both;
+  }
+  @keyframes foto-ablegen {
+    from {
+      transform: translateY(9px) rotate(0deg);
+    }
+    to {
+      transform: translateY(0) rotate(-1.35deg);
+    }
+  }
+}
+
+button.markt {
+  position: relative;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .herz {
+    stroke-dasharray: 1;
+    animation: herz-zeichnen 550ms ease-out;
+  }
+  @keyframes herz-zeichnen {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+}
+
+.markt {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.markt span {
+  --licht: #a92d43;
+}
+
+.markt span:nth-child(4n + 2) {
+  --licht: #96621a;
+}
+
+.markt span:nth-child(4n + 3) {
+  --licht: #26714f;
+}
+
+.markt span:nth-child(4n) {
+  --licht: #365e9a;
+}
+
+.markt[aria-pressed='true'] span {
+  color: var(--licht);
+  text-shadow: 0 0 0.2em color-mix(in srgb, currentColor 28%, transparent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .markt[aria-pressed='true'] span {
+    transition:
+      color 140ms,
+      text-shadow 140ms;
+    transition-delay: calc(var(--platz) * 90ms);
+  }
+}
