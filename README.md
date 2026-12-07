@@ -14,7 +14,7 @@ Am [28. Dezember 2026](./hochzeit-julia-daniel.ics) um **10:30 Uhr** treffen wir
 
 Nach der Trauung gehen wir auf einen Glühwein auf den Weihnachtsmarkt. Zum Mittagessen sind wir in der [Alten Mühle](#alte-mühle) in Siegmar.
 
-Danach ist Zeit für einen Kaffee. Oder mehrere. Und Kuchen.
+Danach ist Zeit für einen Kaffee. Oder mehrere. Und Tee. Und Kuchen.
 
 ## Adressen
 

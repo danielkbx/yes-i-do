@@ -350,6 +350,7 @@ dialog p {
   }
 }
 
+button.tee,
 button.markt {
   position: relative;
   padding: 0;
@@ -358,6 +359,23 @@ button.markt {
   background: transparent;
   font: inherit;
   cursor: pointer;
+}
+
+.tee svg {
+  position: absolute;
+  bottom: 80%;
+  right: 0;
+  width: 1.55em;
+  fill: none;
+  stroke: var(--wein);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.tee path {
+  opacity: 0;
 }
 
 @media (prefers-reduced-motion: no-preference) {
