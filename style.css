@@ -68,7 +68,28 @@ h1 i {
   transform: rotate(-1.35deg);
 }
 
-.foto img {
+.mahlzeit {
+  margin: clamp(2.5rem, 6vw, 4rem) 1rem 1.25rem;
+  color: var(--bordeaux);
+  font-size: clamp(1.25rem, 3.5vw, 1.85rem);
+  font-style: italic;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+.speisekarte {
+  display: block;
+  width: min(90%, 33rem);
+  margin: 0 auto;
+  box-shadow:
+    0 1px 2px rgb(52 32 21 / 24%),
+    2px 5px 8px -2px rgb(52 32 21 / 19%),
+    5px 12px 22px -6px rgb(52 32 21 / 16%);
+  cursor: zoom-in;
+}
+
+.foto img,
+.speisekarte img {
   display: block;
   width: 100%;
   height: auto;
