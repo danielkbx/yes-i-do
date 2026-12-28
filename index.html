@@ -21,7 +21,7 @@
     <link rel="icon" href="favicon.ico?v=2" sizes="16x16 32x32 48x48" />
     <link rel="icon" href="Assets/herz.svg?v=2" type="image/svg+xml" sizes="any" />
     <link rel="apple-touch-icon" href="Assets/apple-touch-icon.png?v=2" sizes="180x180" />
-    <link rel="stylesheet" href="style.css?v=hochzeit-2" />
+    <link rel="stylesheet" href="style.css?v=hochzeit-3" />
   </head>
   <body>
     <main>
@@ -61,6 +61,35 @@
           alt="Speisekarte unserer Hochzeit in der Alten Mühle in Chemnitz vergrößern"
         />
       </a>
+
+      <section class="galerie" aria-labelledby="galerietitel">
+        <h2 class="trenner" id="galerietitel">Augenblicke</h2>
+        <div class="bilder">
+          <a href="Assets/blumen.webp">
+            <img src="Assets/blumen.webp" loading="lazy" alt="Blumenstrauß mit zartrosa Rosen, roten Beeren und Eukalyptus" />
+          </a>
+          <a href="Assets/suppe.webp">
+            <img src="Assets/suppe.webp" loading="lazy" alt="Cremesuppe mit frischem Dill am gedeckten Tisch" />
+          </a>
+          <a href="Assets/salat.webp">
+            <img src="Assets/salat.webp" loading="lazy" alt="Feldsalat mit Birnen und Walnüssen" />
+          </a>
+          <a href="Assets/lachs.webp">
+            <img src="Assets/lachs.webp" loading="lazy" alt="Gebratenes Lachsfilet mit buntem Gemüse" />
+          </a>
+        </div>
+      </section>
     </main>
+
+    <dialog aria-label="Foto in Großansicht">
+      <img alt="" />
+      <div class="steuerung">
+        <button type="button" aria-label="Vorheriges Foto">←</button>
+        <span aria-live="polite"></span>
+        <button type="button" aria-label="Nächstes Foto">→</button>
+        <button type="button" aria-label="Schließen" autofocus>×</button>
+      </div>
+    </dialog>
+    <script src="galerie.js"></script>
   </body>
 </html>

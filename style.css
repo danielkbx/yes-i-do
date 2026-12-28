@@ -152,3 +152,114 @@ h1 i {
     }
   }
 }
+
+.galerie {
+  width: min(90%, 58rem);
+  margin: clamp(3rem, 7vw, 5rem) auto 0;
+}
+
+.galerie h2 {
+  width: min(100%, 24rem);
+  margin-bottom: 1.5rem;
+  color: var(--bordeaux);
+  font: italic clamp(1.7rem, 4vw, 2.4rem)/1.2 Georgia, serif;
+  gap: 1rem;
+}
+
+.bilder {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  aspect-ratio: 1.45;
+  gap: clamp(0.45rem, 1.2vw, 0.9rem);
+}
+
+.bilder a {
+  overflow: hidden;
+  border-radius: 0.3rem;
+  cursor: zoom-in;
+}
+
+.bilder a:first-child {
+  grid-row: span 2;
+}
+
+.bilder a:nth-child(2) {
+  grid-column: span 2;
+}
+
+.bilder img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 36rem) {
+  .bilder {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1.5fr 1fr 1fr;
+    aspect-ratio: 3 / 7;
+  }
+
+  .bilder a:first-child {
+    grid-area: 1 / 1 / 2 / 3;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .bilder img {
+    transition: transform 400ms ease;
+  }
+
+  .bilder a:hover img {
+    transform: scale(1.04);
+  }
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+dialog {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--papier);
+}
+
+dialog::backdrop {
+  background: rgb(25 13 19 / 95%);
+}
+
+dialog img {
+  display: block;
+  width: 90vw;
+  height: 76dvh;
+  object-fit: contain;
+  touch-action: pan-y pinch-zoom;
+}
+
+.steuerung {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.6rem;
+  font: 1rem system-ui, sans-serif;
+}
+
+.steuerung button {
+  background: transparent;
+  color: inherit;
+  border: 0;
+  font-size: 1.6rem;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+
+.steuerung button:last-child {
+  position: absolute;
+  right: 0;
+}
